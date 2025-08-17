@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Mert Fan Club</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" href="favicon.svg" type="image/svg+xml">
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                document.getElementById('watchNowBtn').onclick = function() {
+                    window.open('https://instagram.com/iblamemerty', '_blank');
+                };
+            });
+        </script>
+    </head>
+
+    <body>
+        <div class="main">
+            <header>
+                <div class="siteheader">
+                    <div id="logo"><a href="#"><span>Mert</span></a></div>
+                    <nav>
+                        <div id="aboutbutton"><span><a href="#about">About</a></span></div>
+                        <div id="awardsbutton"><span><a href="#awards">Awards</a></span></div>
+                        <div id="scenesbutton"><span><a href="#scenes">Scenes</a></span></div>
+                        <div id="contactbutton"><span><a href="#contact">Contact</a></span></div>
+                    </nav>
+                    <div class="spacer"></div>
+                    <div class="watchbutton" id="watchNowBtn"><span>Follow Now!</span></div>
+                </div>
+            </header>
+
+            <section class="about" id="about">
+                <div class="about-container">
+                    <img src="about_photo.jpg" alt="a photo of real sigma" class="about-photo">
+                    <div class="about-bio">
+                        <h2>About Mert</h2>
+                        <p>Mert is a dynamic and dedicated bodybuilder, actor, and fitness enthusiast known for his impressive physique and on-screen presence. With years of training and discipline, he has established himself as a prominent figure in the bodybuilding world, competing in various championships and inspiring others with his relentless work ethic.</p>
+                        <p>Beyond the gym, Mert has also ventured into acting, appearing in several films where his commanding physique and charisma have landed him roles that showcase both his strength and versatility. Whether he’s stepping on stage to compete or performing in front of the camera, Mert brings passion and intensity to everything he does.</p>
+                        <p>Driven by a desire to push his limits, Mert continues to evolve as an athlete and entertainer, proving that dedication and perseverance can turn dreams into reality. Follow his journey as he conquers new challenges in bodybuilding and cinema.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="awards" id="awards">
+                <div class="awards-container">
+                    <img src="awards_photo.jpg" alt="another photo of a real sigma" class="awards-photo">
+                    <div class="award-list">
+                        <h2>Mert's Awards</h2>
+                        <ul>
+                            <li>2031 World Amateur Bodybuilding Champion</li>
+                            <li>Seven-time Mr. Olympia winner</li>
+                            <li>Four-time Mr. Universe winner</li>
+                            <li>WWE Hall of Fame</li>
+                            <li>Star on the Hollywood Walk of Fame</li>
+                            <li>Outstanding Actor in a Limited Series or Movie</li>
+                            <li>Best Actor in a Motion Picture – Drama</li>
+                            <li>Best Spoken Word Album</li>
+                            <li>Best Foreign Actor</li>
+                            <li>Best Villain </li>
+                            <li>Lifetime Achievement Award </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="scenes" id="scenes">
+                <div class="scenes-container">
+                    <h2>Mert's Iconic Scenes</h2>
+                    <div class="scene-list">
+                        <div class="scene-item">
+                            <img src="1st_scene.jpg" alt="Mert in action" class="scene-photo">
+                            <div class="scene-description">
+                                <h3>Epic Gym Showdown</h3>
+                                <p>Mert faces his rival in a dramatic gym battle, showcasing his strength and determination. This scene became a fan favorite for its intensity and choreography.</p>
+                        </div>
+                    </div>
+                    <div class="scene-item">
+                        <img src="2nd_scene.jpg" alt="Mert dramatic moment" class="scene-photo">
+                        <div class="scene-description">
+                            <h3>Emotional Monologue</h3>
+                            <p>In this heartfelt moment, Mert delivers a powerful speech about perseverance and overcoming obstacles, inspiring viewers around the world.</p>
+                        </div>
+                    </div>
+                    <div class="scene-item">
+                        <img src="3rd_scene.jpg" alt="Mert action scene" class="scene-photo">
+                        <div class="scene-description">
+                            <h3>Action-Packed Chase</h3>
+                            <p>Mert stars in a thrilling chase sequence, combining athleticism and acting skills in a high-stakes pursuit through the city.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="contact" id="contact">
+                <div class="contact-container">
+                    <h2>Send Mert A Message</h2>
+                    <form class="contact-form" action="https://formspree.io/f/mgvzbaoj" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Your message" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit">Send Message</button>
+                    </form>
+                </div>
+            </section>
+
+
+            <footer class="site-footer">
+                <div class="footer-content">
+                    <p>&copy; 2025 Emsalettin1. All rights reserved.</p>
+                    <p>
+                        Follow on 
+                        <a href="https://github.com/Emsalettin1" target="_blank" rel="noopener noreferrer">Github</a>
+                    </p>
+                    <strong><p>This is just a parody site do not take it serious!</p></strong>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
